@@ -6,12 +6,12 @@ Documenting my work here.
 
 Each document (i.e., each learning target) is a row of data in the curriculum database in Fauna. 
 
-* learning_target
-* lt_code
-* big_idea
-* essential_question
-* eco_context
-* learning_activity
+* learningTarget
+* ltCode
+* bigIdea
+* essentialQuestion
+* ecoContext
+* learningActivity
 
 ## Fauna database name
 
