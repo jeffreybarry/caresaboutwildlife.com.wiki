@@ -1,6 +1,6 @@
 Welcome to the caresaboutwildlife.com wiki!
 
-Documenting my work here.
+Documenting my work here. In less than 30 minutes, I setup my first Fauna database for this project.
 
 ## Document structure
 
